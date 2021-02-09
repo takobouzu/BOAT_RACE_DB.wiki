@@ -8,7 +8,7 @@
 
 ### [300.仕様に関すること](https://github.com/takobouzu/BOAT_RACE_DB/wiki/300.%E4%BB%95%E6%A7%98%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
 
-> *[選手マスタ m_playerの登録方法](https://github.com/takobouzu/BOAT_RACE_DB/wiki/001.%E4%BB%95%E6%A7%98%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8#%E9%81%B8%E6%89%8B%E3%83%9E%E3%82%B9%E3%82%BF-m_playser%E3%81%AE%E7%99%BB%E9%8C%B2%E6%96%B9%E6%B3%95)
+     *[選手マスタ m_playerの登録方法](https://github.com/takobouzu/BOAT_RACE_DB/wiki/001.%E4%BB%95%E6%A7%98%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8#%E9%81%B8%E6%89%8B%E3%83%9E%E3%82%B9%E3%82%BF-m_playser%E3%81%AE%E7%99%BB%E9%8C%B2%E6%96%B9%E6%B3%95)
 
 > *[風向きの定義について](https://github.com/takobouzu/BOAT_RACE_DB/wiki/001.%E4%BB%95%E6%A7%98%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8#%E9%A2%A8%E5%90%91%E3%81%8D%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
