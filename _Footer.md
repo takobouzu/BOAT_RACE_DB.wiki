@@ -1,0 +1,1 @@
+MIT License.　Copyright (c) 2021 [蛸坊主/たこぼうず](https://twitter.com/boatracedb1)
