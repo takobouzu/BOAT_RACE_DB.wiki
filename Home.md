@@ -2,12 +2,11 @@
 
 ボートレースデータベース BOAT_RACE_DBのダウンロード・インストールドキュメントは[こちら](https://github.com/takobouzu/BOAT_RACE_DB)
 
+### [000.ディレクトリ構造](https://github.com/takobouzu/BOAT_RACE_DB/wiki/000_ディレクトリ構造)
+
 ### [100.スクリプト構造](https://github.com/takobouzu/BOAT_RACE_DB/wiki/100.%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E6%A7%8B%E9%80%A0)
-***
-***
+
 ### [200.テーブル構造](https://github.com/takobouzu/BOAT_RACE_DB/wiki/200.%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A7%8B%E9%80%A0)
-***
-***
 
 ### [300.仕様に関すること](https://github.com/takobouzu/BOAT_RACE_DB/wiki/300.%E4%BB%95%E6%A7%98%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
 ***
