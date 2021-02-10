@@ -21,14 +21,10 @@
 
 
 ### [400.データ分析コラム](https://github.com/takobouzu/BOAT_RACE_DB/wiki/400.%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90%E3%82%B3%E3%83%A9%E3%83%A0)
-***
-***
 
 ### [500.検索用SQLサンプル](https://github.com/takobouzu/BOAT_RACE_DB/wiki/500.%E6%A4%9C%E7%B4%A2%E7%94%A8SQL%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
-***
-***
+
 
 ### [600.分析用スクリプトサンプル](https://github.com/takobouzu/BOAT_RACE_DB/wiki/600.%E5%88%86%E6%9E%90%E7%94%A8%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
-***
-***
+
 
