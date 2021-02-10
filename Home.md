@@ -19,6 +19,7 @@
 
 ***
 
+### [301.ボートレース関連指数について](https://github.com/takobouzu/BOAT_RACE_DB/wiki/301.ボートレース関連指数について)
 
 ### [400.データ分析コラム](https://github.com/takobouzu/BOAT_RACE_DB/wiki/400.%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90%E3%82%B3%E3%83%A9%E3%83%A0)
 
