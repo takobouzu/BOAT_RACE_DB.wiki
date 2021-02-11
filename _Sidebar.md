@@ -31,6 +31,9 @@
 
 <details>
   <summary>[[4000.データ分析コラム]]</summary>
+
+ * [[4001.初日部品交換した峰竜太は苦戦する]]
+
 </details>
 
 <details>
