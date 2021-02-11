@@ -35,6 +35,9 @@
 
 <details>
   <summary>[[5000.検索用SQLサンプル]]</summary>
+
+ * [[5001.簡易出走表の出力]]
+
 </details>
 
 <details>
