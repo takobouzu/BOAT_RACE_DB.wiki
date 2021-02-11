@@ -40,8 +40,3 @@
 <details>
   <summary>[[6000.分析用スクリプトサンプル]]</summary>
 </details>
-
-<details>
-  <summary>BOAT_RACE_DBとは？（ここをクリックしてみてね）</summary>
-ボートレースのデーターベースを構築するスクリプト群である。Python3とSQLite3が動作するLinux系OSで動作する。
-</details>
