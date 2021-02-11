@@ -7,11 +7,11 @@
 </details>
 
 <details>
-  <summary>[[1000.スクリプト構造]</summary>
+  <summary>[[1000.スクリプト構造]]</summary>
 </details>
 
 <details>
-  <summary>[[2000.テーブル構造]</summary>
+  <summary>[[2000.テーブル構造]]</summary>
 </details>
 
 <details>
