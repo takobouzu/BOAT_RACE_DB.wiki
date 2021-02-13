@@ -37,7 +37,7 @@
 </details>
 
 <details>
-  <summary>[[5000.検索用SQLサンプル]]</summary>
+  <summary>[[5000.検索用SQL]]</summary>
 
  * [[5001.簡易出走表]]
 
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-  <summary>[[6000.分析用スクリプトサンプル]]</summary>
+  <summary>[[6000.分析用スクリプト]]</summary>
  
  * [[6001.データ検索の基本スクリプト]]
 
