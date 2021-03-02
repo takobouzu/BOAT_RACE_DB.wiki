@@ -29,6 +29,8 @@
 
 　* [[3006.テーブルt_race_tのevent_dateに「初日」が設定されない場合のデータパッチ]]
 
+　* [[3007.テーブルx_race_tのevent_dateに「初日」が設定されない場合のデータパッチ]]
+
 </details>
 
 <details>
